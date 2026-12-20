@@ -1,0 +1,6 @@
+{
+  "name": "Holistic Report Card Ranker",
+  "description": "100% client-side tool for ranking students from scanned West Bengal government school Holistic Progress Report PDFs strictly by marks obtained.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
